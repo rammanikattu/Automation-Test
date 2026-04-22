@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-15T12:58:50 IST" name="Rest Assured API Test Suite" finished-at="2026-04-15T12:58:59 IST" duration-ms="9082">
+    <groups>
+    </groups>
+    <test started-at="2026-04-15T12:58:50 IST" name="EndToEndWorkflowTests" finished-at="2026-04-15T12:58:59 IST" duration-ms="9082">
+      <class name="com.example.tests.EndToEndWorkflowTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:50 IST" name="setUp" finished-at="2026-04-15T12:58:52 IST" duration-ms="1150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Step0_Login()[pri:1, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:52 IST" name="Step0_Login" finished-at="2026-04-15T12:58:52 IST" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step0_Login -->
+        <test-method signature="Step1_CreateUser()[pri:2, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:52 IST" name="Step1_CreateUser" finished-at="2026-04-15T12:58:55 IST" duration-ms="3613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step1_CreateUser -->
+        <test-method signature="Step2_GetUserDetails()[pri:3, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:55 IST" name="Step2_GetUserDetails" finished-at="2026-04-15T12:58:55 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step2_GetUserDetails -->
+        <test-method signature="Step3_GetUserDetails()[pri:4, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:55 IST" name="Step3_GetUserDetails" finished-at="2026-04-15T12:58:56 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step3_GetUserDetails -->
+        <test-method signature="Step4_UpdateUser()[pri:5, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:56 IST" name="Step4_UpdateUser" finished-at="2026-04-15T12:58:57 IST" duration-ms="1053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step4_UpdateUser -->
+        <test-method signature="Step5_GetUpdatedUserDetails()[pri:6, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:57 IST" name="Step5_GetUpdatedUserDetails" finished-at="2026-04-15T12:58:57 IST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step5_GetUpdatedUserDetails -->
+        <test-method signature="Step6_DeleteUser()[pri:7, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:57 IST" name="Step6_DeleteUser" finished-at="2026-04-15T12:58:57 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step6_DeleteUser -->
+        <test-method signature="Step7_VerifyWorkflowCompletion()[pri:8, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:57 IST" name="Step7_VerifyWorkflowCompletion" finished-at="2026-04-15T12:58:57 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Step7_VerifyWorkflowCompletion -->
+        <test-method signature="Test8_GetAllUsers()[pri:9, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:57 IST" name="Test8_GetAllUsers" finished-at="2026-04-15T12:58:57 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test8_GetAllUsers -->
+        <test-method signature="Test9_CreateMultipleUsers()[pri:10, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:57 IST" name="Test9_CreateMultipleUsers" finished-at="2026-04-15T12:58:58 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test9_CreateMultipleUsers -->
+        <test-method signature="Test10_UserValidation()[pri:11, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:58 IST" name="Test10_UserValidation" finished-at="2026-04-15T12:58:59 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test10_UserValidation -->
+        <test-method signature="Test11_NonExistentUser()[pri:12, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:59 IST" name="Test11_NonExistentUser" finished-at="2026-04-15T12:58:59 IST" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test11_NonExistentUser -->
+        <test-method signature="Test12_UserFieldsValidation()[pri:13, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:59 IST" name="Test12_UserFieldsValidation" finished-at="2026-04-15T12:58:59 IST" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test12_UserFieldsValidation -->
+        <test-method signature="Test13_DeleteNonExistentUser()[pri:14, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:59 IST" name="Test13_DeleteNonExistentUser" finished-at="2026-04-15T12:58:59 IST" duration-ms="368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test13_DeleteNonExistentUser -->
+        <test-method signature="Test14_TokenValidation()[pri:15, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:59 IST" name="Test14_TokenValidation" finished-at="2026-04-15T12:58:59 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test14_TokenValidation -->
+        <test-method signature="Test15_CompleteWorkflowSummary()[pri:16, instance:com.example.tests.EndToEndWorkflowTests@386f0da3]" started-at="2026-04-15T12:58:59 IST" name="Test15_CompleteWorkflowSummary" finished-at="2026-04-15T12:58:59 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test15_CompleteWorkflowSummary -->
+      </class> <!-- com.example.tests.EndToEndWorkflowTests -->
+    </test> <!-- EndToEndWorkflowTests -->
+  </suite> <!-- Rest Assured API Test Suite -->
+</testng-results>
