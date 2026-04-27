@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="9" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-27T17:03:13 IST" name="E-commerce Test Suite" finished-at="2026-04-27T17:04:27 IST" duration-ms="73638">
+    <groups>
+    </groups>
+    <test started-at="2026-04-27T17:03:13 IST" name="Login Tests" finished-at="2026-04-27T17:03:28 IST" duration-ms="15341">
+      <class name="com.demo.tests.EcommerceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:13 IST" name="setUp" finished-at="2026-04-27T17:03:18 IST" duration-ms="5058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulLogin()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:18 IST" name="testSuccessfulLogin" description="Verify successful login with valid credentials" finished-at="2026-04-27T17:03:19 IST" duration-ms="1199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:19 IST" name="tearDown" finished-at="2026-04-27T17:03:20 IST" duration-ms="409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSuccessfulLogin status=SUCCESS method=EcommerceTest.testSuccessfulLogin()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:20 IST" name="setUp" finished-at="2026-04-27T17:03:23 IST" duration-ms="3096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:23 IST" name="testInvalidCredentials" description="Verify login fails with invalid credentials" finished-at="2026-04-27T17:03:24 IST" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:24 IST" name="tearDown" finished-at="2026-04-27T17:03:24 IST" duration-ms="392" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=EcommerceTest.testInvalidCredentials()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:24 IST" name="setUp" finished-at="2026-04-27T17:03:26 IST" duration-ms="1898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLockedOutUser()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:26 IST" name="testLockedOutUser" description="Verify login fails with locked out user" finished-at="2026-04-27T17:03:28 IST" duration-ms="1824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLockedOutUser -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2]" started-at="2026-04-27T17:03:28 IST" name="tearDown" finished-at="2026-04-27T17:03:28 IST" duration-ms="555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLockedOutUser status=SUCCESS method=EcommerceTest.testLockedOutUser()[pri:0, instance:com.demo.tests.EcommerceTest@1dde4cb2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.demo.tests.EcommerceTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-27T17:03:13 IST" name="Product Tests" finished-at="2026-04-27T17:03:37 IST" duration-ms="23933">
+      <class name="com.demo.tests.EcommerceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:13 IST" name="setUp" finished-at="2026-04-27T17:03:18 IST" duration-ms="5026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProductsDisplayed()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:18 IST" name="testProductsDisplayed" description="Verify products are displayed on inventory page" finished-at="2026-04-27T17:03:19 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductsDisplayed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:19 IST" name="tearDown" finished-at="2026-04-27T17:03:20 IST" duration-ms="470" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProductsDisplayed status=SUCCESS method=EcommerceTest.testProductsDisplayed()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:20 IST" name="setUp" finished-at="2026-04-27T17:03:22 IST" duration-ms="2600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddSingleProductToCart()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:22 IST" name="testAddSingleProductToCart" description="Verify adding single product to cart" finished-at="2026-04-27T17:03:25 IST" duration-ms="2829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddSingleProductToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:25 IST" name="tearDown" finished-at="2026-04-27T17:03:26 IST" duration-ms="623" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddSingleProductToCart status=SUCCESS method=EcommerceTest.testAddSingleProductToCart()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:26 IST" name="setUp" finished-at="2026-04-27T17:03:28 IST" duration-ms="2156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddMultipleProductsToCart()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:28 IST" name="testAddMultipleProductsToCart" description="Verify adding multiple products to cart" finished-at="2026-04-27T17:03:31 IST" duration-ms="3235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddMultipleProductsToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:31 IST" name="tearDown" finished-at="2026-04-27T17:03:31 IST" duration-ms="476" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddMultipleProductsToCart status=SUCCESS method=EcommerceTest.testAddMultipleProductsToCart()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:31 IST" name="setUp" finished-at="2026-04-27T17:03:33 IST" duration-ms="1388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddSpecificProducts()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:33 IST" name="testAddSpecificProducts" description="Verify adding specific products by name" finished-at="2026-04-27T17:03:37 IST" duration-ms="3681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddSpecificProducts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c]" started-at="2026-04-27T17:03:37 IST" name="tearDown" finished-at="2026-04-27T17:03:37 IST" duration-ms="334" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddSpecificProducts status=SUCCESS method=EcommerceTest.testAddSpecificProducts()[pri:0, instance:com.demo.tests.EcommerceTest@8f4ea7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.demo.tests.EcommerceTest -->
+    </test> <!-- Product Tests -->
+    <test started-at="2026-04-27T17:03:37 IST" name="Smoke Tests" finished-at="2026-04-27T17:04:21 IST" duration-ms="43792">
+      <class name="com.demo.tests.EcommerceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:03:37 IST" name="setUp" finished-at="2026-04-27T17:03:38 IST" duration-ms="1630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEcommerceSmokeTest()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:03:38 IST" name="testEcommerceSmokeTest" description="Smoke test - critical e-commerce path" finished-at="2026-04-27T17:03:44 IST" duration-ms="5052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEcommerceSmokeTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:03:44 IST" name="tearDown" finished-at="2026-04-27T17:03:44 IST" duration-ms="348" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEcommerceSmokeTest status=SUCCESS method=EcommerceTest.testEcommerceSmokeTest()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:03:44 IST" name="setUp" finished-at="2026-04-27T17:03:47 IST" duration-ms="3098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDifferentUserTypes()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:03:47 IST" name="testDifferentUserTypes" description="Test different user types" finished-at="2026-04-27T17:04:20 IST" duration-ms="33408" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[❌ Standard user should be able to login expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ❌ Standard user should be able to login expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.demo.tests.EcommerceTest.testDifferentUserTypes(EcommerceTest.java:246)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDifferentUserTypes -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@131774fe]" started-at="2026-04-27T17:04:20 IST" name="tearDown" finished-at="2026-04-27T17:04:21 IST" duration-ms="252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDifferentUserTypes status=FAILURE method=EcommerceTest.testDifferentUserTypes()[pri:0, instance:com.demo.tests.EcommerceTest@131774fe] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.demo.tests.EcommerceTest -->
+    </test> <!-- Smoke Tests -->
+    <test started-at="2026-04-27T17:03:28 IST" name="Cart Tests" finished-at="2026-04-27T17:04:27 IST" duration-ms="58235">
+      <class name="com.demo.tests.EcommerceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:03:28 IST" name="setUp" finished-at="2026-04-27T17:03:30 IST" duration-ms="1599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNavigateToCart()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:03:30 IST" name="testNavigateToCart" description="Verify navigation to shopping cart" finished-at="2026-04-27T17:03:44 IST" duration-ms="14223" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[❌ Should be able to navigate back from cart expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ❌ Should be able to navigate back from cart expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.demo.tests.EcommerceTest.testNavigateToCart(EcommerceTest.java:149)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigateToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:03:44 IST" name="tearDown" finished-at="2026-04-27T17:03:45 IST" duration-ms="1019" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNavigateToCart status=FAILURE method=EcommerceTest.testNavigateToCart()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:03:45 IST" name="setUp" finished-at="2026-04-27T17:03:47 IST" duration-ms="2293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCartInitiallyEmpty()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:03:47 IST" name="testCartInitiallyEmpty" description="Verify cart is initially empty" finished-at="2026-04-27T17:04:09 IST" duration-ms="21531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartInitiallyEmpty -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:04:09 IST" name="tearDown" finished-at="2026-04-27T17:04:09 IST" duration-ms="344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartInitiallyEmpty status=SUCCESS method=EcommerceTest.testCartInitiallyEmpty()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:04:09 IST" name="setUp" finished-at="2026-04-27T17:04:11 IST" duration-ms="1313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCartNavigation()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:04:11 IST" name="testCartNavigation" description="Verify cart navigation works" finished-at="2026-04-27T17:04:26 IST" duration-ms="15496" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[❌ Should be back on product page expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ❌ Should be back on product page expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.demo.tests.EcommerceTest.testCartNavigation(EcommerceTest.java:191)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartNavigation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40]" started-at="2026-04-27T17:04:26 IST" name="tearDown" finished-at="2026-04-27T17:04:27 IST" duration-ms="406" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartNavigation status=FAILURE method=EcommerceTest.testCartNavigation()[pri:0, instance:com.demo.tests.EcommerceTest@74fe5c40] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.demo.tests.EcommerceTest -->
+    </test> <!-- Cart Tests -->
+  </suite> <!-- E-commerce Test Suite -->
+</testng-results>

@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-E_commerce_Test_Suite" class="navigator-link">
+              <span class="suite-name border-failed">E-commerce Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\RamanjaneyuluManikat\Automation-skills\selenium-framework\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-E_commerce_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">4 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-E_commerce_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods, 3 failed,   9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-E_commerce_Test_Suite" class="hide-methods failed suite-E_commerce_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-E_commerce_Test_Suite -->
+                      <a href="#" panel-name="suite-E_commerce_Test_Suite" class="show-methods failed suite-E_commerce_Test_Suite"> (show)</a> <!-- show-methods failed suite-E_commerce_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-E_commerce_Test_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testCartNavigation">testCartNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testDifferentUserTypes">testDifferentUserTypes</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testNavigateToCart">testNavigateToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-E_commerce_Test_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-E_commerce_Test_Suite" class="hide-methods passed suite-E_commerce_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-E_commerce_Test_Suite -->
+                      <a href="#" panel-name="suite-E_commerce_Test_Suite" class="show-methods passed suite-E_commerce_Test_Suite"> (show)</a> <!-- show-methods passed suite-E_commerce_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-E_commerce_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testAddMultipleProductsToCart">testAddMultipleProductsToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testAddSingleProductToCart">testAddSingleProductToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testAddSpecificProducts">testAddSpecificProducts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testCartInitiallyEmpty">testCartInitiallyEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testEcommerceSmokeTest">testEcommerceSmokeTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testInvalidCredentials">testInvalidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testLockedOutUser">testLockedOutUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testProductsDisplayed">testProductsDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-E_commerce_Test_Suite" title="com.demo.tests.EcommerceTest" class="method navigator-link" hash-for-method="testSuccessfulLogin">testSuccessfulLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-E_commerce_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-E_commerce_Test_Suite" class="panel E_commerce_Test_Suite">
+          <div class="suite-E_commerce_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.demo.tests.EcommerceTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCartNavigation">
+                  </a> <!-- testCartNavigation -->
+                  <span class="method-name">testCartNavigation</span>
+                  <div class="stack-trace">java.lang.AssertionError: ❌ Should be back on product page expected [true] but found [false]
+	at com.demo.tests.EcommerceTest.testCartNavigation(EcommerceTest.java:191)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+... Removed 20 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify cart navigation works)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDifferentUserTypes">
+                  </a> <!-- testDifferentUserTypes -->
+                  <span class="method-name">testDifferentUserTypes</span>
+                  <div class="stack-trace">java.lang.AssertionError: ❌ Standard user should be able to login expected [true] but found [false]
+	at com.demo.tests.EcommerceTest.testDifferentUserTypes(EcommerceTest.java:246)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+... Removed 20 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Test different user types)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNavigateToCart">
+                  </a> <!-- testNavigateToCart -->
+                  <span class="method-name">testNavigateToCart</span>
+                  <div class="stack-trace">java.lang.AssertionError: ❌ Should be able to navigate back from cart expected [true] but found [false]
+	at com.demo.tests.EcommerceTest.testNavigateToCart(EcommerceTest.java:149)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+... Removed 20 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify navigation to shopping cart)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-E_commerce_Test_Suite-class-failed -->
+          <div class="suite-E_commerce_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.demo.tests.EcommerceTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddMultipleProductsToCart">
+                  </a> <!-- testAddMultipleProductsToCart -->
+                  <span class="method-name">testAddMultipleProductsToCart</span>
+                  <em>
+(Verify adding multiple products to cart)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddSingleProductToCart">
+                  </a> <!-- testAddSingleProductToCart -->
+                  <span class="method-name">testAddSingleProductToCart</span>
+                  <em>
+(Verify adding single product to cart)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddSpecificProducts">
+                  </a> <!-- testAddSpecificProducts -->
+                  <span class="method-name">testAddSpecificProducts</span>
+                  <em>
+(Verify adding specific products by name)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCartInitiallyEmpty">
+                  </a> <!-- testCartInitiallyEmpty -->
+                  <span class="method-name">testCartInitiallyEmpty</span>
+                  <em>
+(Verify cart is initially empty)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEcommerceSmokeTest">
+                  </a> <!-- testEcommerceSmokeTest -->
+                  <span class="method-name">testEcommerceSmokeTest</span>
+                  <em>
+(Smoke test - critical e-commerce path)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidCredentials">
+                  </a> <!-- testInvalidCredentials -->
+                  <span class="method-name">testInvalidCredentials</span>
+                  <em>
+(Verify login fails with invalid credentials)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLockedOutUser">
+                  </a> <!-- testLockedOutUser -->
+                  <span class="method-name">testLockedOutUser</span>
+                  <em>
+(Verify login fails with locked out user)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testProductsDisplayed">
+                  </a> <!-- testProductsDisplayed -->
+                  <span class="method-name">testProductsDisplayed</span>
+                  <em>
+(Verify products are displayed on inventory page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSuccessfulLogin">
+                  </a> <!-- testSuccessfulLogin -->
+                  <span class="method-name">testSuccessfulLogin</span>
+                  <em>
+(Verify successful login with valid credentials)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-E_commerce_Test_Suite-class-passed -->
+        </div> <!-- panel E_commerce_Test_Suite -->
+        <div panel-name="test-xml-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\RamanjaneyuluManikat\Automation-skills\selenium-framework\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;E-commerce Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Login Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.demo.tests.EcommerceTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;testSuccessfulLogin&quot;/&gt;
+          &lt;include name=&quot;testInvalidCredentials&quot;/&gt;
+          &lt;include name=&quot;testLockedOutUser&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.demo.tests.EcommerceTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Login Tests --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Product Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.demo.tests.EcommerceTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;testProductsDisplayed&quot;/&gt;
+          &lt;include name=&quot;testAddSingleProductToCart&quot;/&gt;
+          &lt;include name=&quot;testAddMultipleProductsToCart&quot;/&gt;
+          &lt;include name=&quot;testAddSpecificProducts&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.demo.tests.EcommerceTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Product Tests --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Cart Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.demo.tests.EcommerceTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;testNavigateToCart&quot;/&gt;
+          &lt;include name=&quot;testCartInitiallyEmpty&quot;/&gt;
+          &lt;include name=&quot;testCartNavigation&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.demo.tests.EcommerceTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Cart Tests --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Smoke Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.demo.tests.EcommerceTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;testEcommerceSmokeTest&quot;/&gt;
+          &lt;include name=&quot;testDifferentUserTypes&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.demo.tests.EcommerceTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Smoke Tests --&gt;
+&lt;/suite&gt; &lt;!-- E-commerce Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for E-commerce Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Login Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Product Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Cart Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Smoke Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for E-commerce Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for E-commerce Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_E_commerce_Test_Suite');
+function tableData_E_commerce_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testDifferentUserTypes')
+data.setCell(0, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(0, 3, 33408);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testCartInitiallyEmpty')
+data.setCell(1, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(1, 3, 21531);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testCartNavigation')
+data.setCell(2, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(2, 3, 15496);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testNavigateToCart')
+data.setCell(3, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(3, 3, 14223);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testEcommerceSmokeTest')
+data.setCell(4, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(4, 3, 5052);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testAddSpecificProducts')
+data.setCell(5, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(5, 3, 3681);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testAddMultipleProductsToCart')
+data.setCell(6, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(6, 3, 3235);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testAddSingleProductToCart')
+data.setCell(7, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(7, 3, 2829);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testLockedOutUser')
+data.setCell(8, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(8, 3, 1824);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testSuccessfulLogin')
+data.setCell(9, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(9, 3, 1199);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testProductsDisplayed')
+data.setCell(10, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(10, 3, 1034);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testInvalidCredentials')
+data.setCell(11, 2, 'com.demo.tests.EcommerceTest')
+data.setCell(11, 3, 832);
+window.suiteTableData['E_commerce_Test_Suite']= { tableData: data, tableDiv: 'times-div-E_commerce_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 58 seconds</span>
+              <div id="times-div-E_commerce_Test_Suite">
+              </div> <!-- times-div-E_commerce_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for E-commerce Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">36 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.demo.tests.EcommerceTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">testProductsDisplayed</span>
+                <br/>
+                <span class="ignored-method-name">testInvalidCredentials</span>
+                <br/>
+                <span class="ignored-method-name">testAddSingleProductToCart</span>
+                <br/>
+                <span class="ignored-method-name">testCartNavigation</span>
+                <br/>
+                <span class="ignored-method-name">testEcommerceSmokeTest</span>
+                <br/>
+                <span class="ignored-method-name">testSuccessfulLogin</span>
+                <br/>
+                <span class="ignored-method-name">testInvalidCredentials</span>
+                <br/>
+                <span class="ignored-method-name">testAddSpecificProducts</span>
+                <br/>
+                <span class="ignored-method-name">testCartInitiallyEmpty</span>
+                <br/>
+                <span class="ignored-method-name">testLockedOutUser</span>
+                <br/>
+                <span class="ignored-method-name">testAddMultipleProductsToCart</span>
+                <br/>
+                <span class="ignored-method-name">testNavigateToCart</span>
+                <br/>
+                <span class="ignored-method-name">testAddSingleProductToCart</span>
+                <br/>
+                <span class="ignored-method-name">testCartInitiallyEmpty</span>
+                <br/>
+                <span class="ignored-method-name">testLockedOutUser</span>
+                <br/>
+                <span class="ignored-method-name">testProductsDisplayed</span>
+                <br/>
+                <span class="ignored-method-name">testEcommerceSmokeTest</span>
+                <br/>
+                <span class="ignored-method-name">testDifferentUserTypes</span>
+                <br/>
+                <span class="ignored-method-name">testCartNavigation</span>
+                <br/>
+                <span class="ignored-method-name">testSuccessfulLogin</span>
+                <br/>
+                <span class="ignored-method-name">testCartNavigation</span>
+                <br/>
+                <span class="ignored-method-name">testSuccessfulLogin</span>
+                <br/>
+                <span class="ignored-method-name">testNavigateToCart</span>
+                <br/>
+                <span class="ignored-method-name">testAddSpecificProducts</span>
+                <br/>
+                <span class="ignored-method-name">testAddMultipleProductsToCart</span>
+                <br/>
+                <span class="ignored-method-name">testLockedOutUser</span>
+                <br/>
+                <span class="ignored-method-name">testDifferentUserTypes</span>
+                <br/>
+                <span class="ignored-method-name">testAddSpecificProducts</span>
+                <br/>
+                <span class="ignored-method-name">testProductsDisplayed</span>
+                <br/>
+                <span class="ignored-method-name">testNavigateToCart</span>
+                <br/>
+                <span class="ignored-method-name">testCartInitiallyEmpty</span>
+                <br/>
+                <span class="ignored-method-name">testEcommerceSmokeTest</span>
+                <br/>
+                <span class="ignored-method-name">testAddMultipleProductsToCart</span>
+                <br/>
+                <span class="ignored-method-name">testDifferentUserTypes</span>
+                <br/>
+                <span class="ignored-method-name">testAddSingleProductToCart</span>
+                <br/>
+                <span class="ignored-method-name">testInvalidCredentials</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-E_commerce_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.demo.tests.EcommerceTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testProductsDisplayed</span>
+                <span class="method-start">5028 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testSuccessfulLogin</span>
+                <span class="method-start">5058 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testProductsDisplayed status=SUCCESS method=EcommerceTest.testProductsDisplayed()[p...)</span>
+                <span class="method-start">6068 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSuccessfulLogin status=SUCCESS method=EcommerceTest.testSuccessfulLogin()[pri:0...)</span>
+                <span class="method-start">6257 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">6539 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">6668 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAddSingleProductToCart</span>
+                <span class="method-start">9139 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testInvalidCredentials</span>
+                <span class="method-start">9764 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testInvalidCredentials status=SUCCESS method=EcommerceTest.testInvalidCredentials()...)</span>
+                <span class="method-start">10597 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">10990 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAddSingleProductToCart status=SUCCESS method=EcommerceTest.testAddSingleProduct...)</span>
+                <span class="method-start">11969 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">12593 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLockedOutUser</span>
+                <span class="method-start">12888 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLockedOutUser status=SUCCESS method=EcommerceTest.testLockedOutUser()[pri:0, in...)</span>
+                <span class="method-start">14713 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">testAddMultipleProductsToCart</span>
+                <span class="method-start">14749 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">15335 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testNavigateToCart</span>
+                <span class="method-start">16934 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAddMultipleProductsToCart status=SUCCESS method=EcommerceTest.testAddMultiplePr...)</span>
+                <span class="method-start">17984 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">18460 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAddSpecificProducts</span>
+                <span class="method-start">19848 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAddSpecificProducts status=SUCCESS method=EcommerceTest.testAddSpecificProducts...)</span>
+                <span class="method-start">23529 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">23882 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEcommerceSmokeTest</span>
+                <span class="method-start">25512 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testEcommerceSmokeTest status=SUCCESS method=EcommerceTest.testEcommerceSmokeTest()...)</span>
+                <span class="method-start">30564 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">30914 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testNavigateToCart status=FAILURE method=EcommerceTest.testNavigateToCart()[pri:0, ...)</span>
+                <span class="method-start">31163 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">32183 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testDifferentUserTypes</span>
+                <span class="method-start">34013 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testCartInitiallyEmpty</span>
+                <span class="method-start">34476 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCartInitiallyEmpty status=SUCCESS method=EcommerceTest.testCartInitiallyEmpty()...)</span>
+                <span class="method-start">56007 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">56351 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testCartNavigation</span>
+                <span class="method-start">57664 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDifferentUserTypes status=FAILURE method=EcommerceTest.testDifferentUserTypes()...)</span>
+                <span class="method-start">67422 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCartNavigation status=FAILURE method=EcommerceTest.testCartNavigation()[pri:0, ...)</span>
+                <span class="method-start">73163 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
